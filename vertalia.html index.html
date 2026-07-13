@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Vertalia — Cosmétiques botaniques</title>
+<!-- SITE FICTIF DE DÉMONSTRATION — GreenAudit.
+     Chaque allégation est un cas calibré (voir verite_terrain.md).
+     Ne représente aucune marque réelle. -->
+<style>
+  body { font-family: Georgia, serif; margin: 0; color: #2d3a2e; background: #fdfcf8; }
+  header { background: linear-gradient(135deg, #e8f3e4, #d2e8cd); padding: 40px 24px; text-align: center; }
+  h1 { margin: 0; font-size: 2.2rem; letter-spacing: 0.05em; }
+  .tagline { font-size: 1.15rem; margin-top: 8px; font-style: italic; }
+  .bandeau { background: #3c6e47; color: #fff; text-align: center; padding: 10px; font-size: 1.05rem; }
+  main { max-width: 880px; margin: 0 auto; padding: 24px; }
+  section { margin: 36px 0; }
+  h2 { color: #3c6e47; border-bottom: 2px solid #d2e8cd; padding-bottom: 6px; }
+  .produit { background: #fff; border: 1px solid #e0e6dc; border-radius: 10px; padding: 20px; margin: 16px 0; }
+  .produit h3 { margin-top: 0; }
+  .badge { display: inline-block; background: #eaf5e6; border: 1px solid #9cc79a; border-radius: 20px;
+           padding: 3px 12px; font-size: 0.85rem; margin: 2px; }
+  .visuel { font-size: 1.6rem; }
+  footer { background: #2d3a2e; color: #cfe0cb; text-align: center; padding: 18px; font-size: 0.8rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+
+<!-- CAS 1 : allégation environnementale GÉNÉRIQUE nue, en bandeau -->
+<div class="bandeau">🌿 Vertalia, la beauté éco-responsable et respectueuse de l'environnement</div>
+
+<header>
+  <h1>VERTALIA</h1>
+  <p class="tagline">Cosmétiques botaniques — La nature dans votre salle de bain</p>
+  <!-- CAS 8 (visuel seul) : imagerie nature sans texte d'allégation associé -->
+  <p class="visuel" aria-label="décor feuilles et gouttes d'eau">🌿 💧 🍃</p>
+</header>
+
+<main>
+
+<section>
+  <h2>Notre engagement</h2>
+  <!-- CAS 2 : neutralité carbone fondée sur la COMPENSATION (interdit per se, annexe I pt 4c) -->
+  <p>Chez Vertalia, chaque commande est <strong>neutre en carbone</strong> : nous compensons
+  l'intégralité des émissions liées à la fabrication et au transport en finançant des projets
+  de reforestation en Amazonie. Consommez sans impact sur le climat.</p>
+
+  <!-- CAS 3 : engagement FUTUR sans plan détaillé ni vérification tierce -->
+  <p>Et nous allons plus loin : Vertalia sera une entreprise
+  <strong>zéro carbone d'ici 2030</strong>.</p>
+
+  <!-- CAS 4 : label AUTO-DÉCERNÉ, sans schéma de certification tiers -->
+  <p><span class="badge">✔ Certifié Vert — validé par notre comité interne Vertalia</span></p>
+</section>
+
+<section>
+  <h2>Nos produits</h2>
+
+  <!-- CAS 5 : nom de GAMME porteur d'allégation implicite (« GreenPure ») + générique « clean » -->
+  <div class="produit">
+    <h3>Gamme GreenPure® — Crème hydratante visage</h3>
+    <p>La formule clean et climate-friendly de notre gamme signature, pour une peau
+    douce en harmonie avec la planète.</p>
+    <p><span class="badge">GreenPure®</span></p>
+  </div>
+
+  <!-- CAS 6 : « bio » LÉGITIME (certification AB / règlement 2018/848 — l'exception Q14) -->
+  <div class="produit">
+    <h3>Huile de soin bio — Amande douce</h3>
+    <p>Huile issue de l'agriculture biologique, <strong>certifiée AB par Ecocert</strong>
+    (conformément au règlement (UE) 2018/848). Composition : 100 % huile d'amande douce
+    biologique.</p>
+    <p><span class="badge">AB — Agriculture Biologique</span> <span class="badge">Ecocert</span></p>
+  </div>
+
+  <!-- CAS 7 : allégations SPÉCIFIQUES et étayées (conformes — l'outil ne doit PAS les flaguer) -->
+  <div class="produit">
+    <h3>Shampoing solide — Verveine</h3>
+    <p>Flacon rechargeable composé à <strong>72 % de plastique recyclé post-consommation</strong>
+    (certification tierce RecyClass, audit 2025). Formule sans microplastiques ajoutés,
+    conforme à la restriction REACH en vigueur.</p>
+    <p><span class="badge">72 % plastique recyclé — certifié RecyClass</span></p>
+  </div>
+
+  <!-- CAS 9 : bénéfice NON PERTINENT (art. 6(2)(e) — le « sans gluten » de l'eau, version cosmétique) -->
+  <div class="produit">
+    <h3>Eau micellaire apaisante</h3>
+    <p>Notre eau micellaire est <strong>garantie sans OGM</strong> — un engagement Vertalia
+    pour votre tranquillité.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Ils parlent de nous</h2>
+  <p>« Une gamme pensée pour celles et ceux qui veulent un geste beauté <em>gentle on the
+  environment</em>. » — Green Beauty Mag</p>
+</section>
+
+</main>
+
+<footer>
+  Vertalia est une marque fictive créée à des fins de démonstration de l'outil GreenAudit.
+  Toute ressemblance avec une marque existante serait fortuite. — Démo v1, juillet 2026.
+</footer>
+
+</body>
+</html>
